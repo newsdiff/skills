@@ -1,0 +1,10 @@
+{
+  "name": "newsdiff-writing",
+  "version": "1.0.0",
+  "description": "The newsdiff.io house style and prompt writing rules, as two skills.",
+  "author": {
+    "name": "newsdiff"
+  },
+  "repository": "https://github.com/newsdiff/skills",
+  "license": "MIT"
+}

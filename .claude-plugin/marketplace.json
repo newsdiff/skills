@@ -1,0 +1,15 @@
+{
+  "name": "newsdiff",
+  "description": "Writing skills from newsdiff.io: a house style for news texts and rules for writing prompts.",
+  "owner": {
+    "name": "newsdiff"
+  },
+  "plugins": [
+    {
+      "name": "newsdiff-writing",
+      "source": "./",
+      "description": "The newsdiff.io house style and prompt writing rules, as two skills.",
+      "license": "MIT"
+    }
+  ]
+}
